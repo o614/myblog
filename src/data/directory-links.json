@@ -92,6 +92,16 @@
         "name": "Apple 系统状态",
         "url": "https://www.apple.com/support/systemstatus/",
         "detail": "检查 Apple 服务是否异常"
+      },
+      {
+        "name": "Apple 账户锁定或停用",
+        "url": "https://support.apple.com/zh-cn/102640",
+        "detail": "账号锁定、停用与访问恢复"
+      },
+      {
+        "name": "Apple 解锁申请被拒",
+        "url": "https://support.apple.com/zh-cn/127518",
+        "detail": "账户解锁申请被拒后的处理"
       }
     ]
   },
@@ -223,6 +233,16 @@
         "name": "Microsoft Copilot",
         "url": "https://copilot.com/",
         "detail": "Copilot 网页版"
+      },
+      {
+        "name": "ChatGPT 与 Codex 共享额度说明",
+        "url": "https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-shared-usage-limits",
+        "detail": "共享额度、使用限制和计费"
+      },
+      {
+        "name": "Claude 订阅退款说明",
+        "url": "https://support.claude.com/en/articles/12386328-request-a-refund-for-a-paid-claude-plan",
+        "detail": "官网、Apple 和 Google Play 退款渠道"
       }
     ]
   },
@@ -394,6 +414,11 @@
         "name": "Gemini 官方帮助中心",
         "url": "https://support.google.com/gemini/",
         "detail": "Gemini 使用、登录问题"
+      },
+      {
+        "name": "Google 账号停用与申诉",
+        "url": "https://support.google.com/accounts/answer/40695",
+        "detail": "账号停用原因与官方申诉入口"
       }
     ]
   }
